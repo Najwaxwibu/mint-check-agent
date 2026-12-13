@@ -1,0 +1,54 @@
+* { box-sizing: border-box; margin: 0; }
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: radial-gradient(1100px 550px at 85% -10%, #123b2e 0%, transparent 60%),
+    radial-gradient(900px 500px at -10% 110%, #1c2447 0%, transparent 55%), #070b12;
+  color: #e8eef7; min-height: 100vh;
+}
+.wrap { max-width: 920px; margin: 0 auto; padding: 40px 20px 64px; }
+.badge { display: inline-block; padding: 4px 12px; border: 1px solid #2dd4a8; color: #2dd4a8;
+  border-radius: 999px; font-size: 12px; letter-spacing: .14em; font-weight: 700; }
+h1 { font-size: clamp(34px, 6vw, 56px); line-height: 1.04; margin: 16px 0 10px; }
+h1 .grad { background: linear-gradient(90deg, #2dd4a8, #7dd3fc); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.sub { color: #9fb0c7; font-size: 17px; max-width: 640px; line-height: 1.55; }
+.form { display: flex; gap: 10px; margin: 28px 0 8px; flex-wrap: wrap; }
+input { flex: 1 1 380px; padding: 16px 18px; border-radius: 14px; border: 1px solid #26344d;
+  background: #0c1322; color: #e8eef7; font-size: 15px; font-family: ui-monospace, monospace; }
+input:focus { outline: 2px solid #2dd4a8; }
+button { padding: 16px 26px; border: 0; border-radius: 14px; background: linear-gradient(90deg, #14b88a, #0ea5c6);
+  color: #04120d; font-weight: 800; font-size: 15px; cursor: pointer; }
+button:disabled { opacity: .55; cursor: wait; }
+.hint { color: #71839e; font-size: 13px; }
+.err { margin-top: 18px; padding: 14px 18px; border-radius: 12px; background: #2a1016; border: 1px solid #7f1d2e; color: #fda4af; }
+.demo-banner { margin-top: 22px; padding: 14px 18px; border-radius: 12px; background: #2a2107;
+  border: 1px dashed #eab308; color: #fde68a; font-weight: 700; text-align: center; letter-spacing: .06em; }
+.card { margin-top: 22px; background: rgba(13, 20, 36, .88); border: 1px solid #22314e; border-radius: 20px; padding: 26px; }
+.head { display: flex; gap: 26px; align-items: center; flex-wrap: wrap; }
+.score { font-size: 76px; font-weight: 900; line-height: 1; }
+.score small { font-size: 22px; color: #71839e; font-weight: 600; }
+.verdict { font-size: 13px; font-weight: 900; letter-spacing: .16em; padding: 6px 14px; border-radius: 999px; display: inline-block; }
+.v-aman { background: #062e22; color: #2dd4a8; border: 1px solid #2dd4a8; }
+.v-waspada { background: #2e2406; color: #facc15; border: 1px solid #facc15; }
+.v-hindari { background: #2e0a10; color: #fb7185; border: 1px solid #fb7185; }
+.token { font-size: 24px; font-weight: 800; margin-top: 10px; }
+.mint { font-family: ui-monospace, monospace; font-size: 12px; color: #71839e; word-break: break-all; }
+.memo { margin-top: 18px; font-size: 16.5px; line-height: 1.65; color: #c9d6ea; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 22px; }
+.stat { background: #0a1120; border: 1px solid #1c2a44; border-radius: 14px; padding: 14px 16px; }
+.stat .k { font-size: 11px; letter-spacing: .12em; color: #71839e; font-weight: 700; }
+.stat .v { font-size: 19px; font-weight: 800; margin-top: 5px; }
+.points { margin-top: 24px; display: grid; gap: 14px; }
+.point { border-top: 1px solid #1c2a44; padding-top: 14px; }
+.point-top { display: flex; justify-content: space-between; gap: 12px; font-weight: 800; }
+.bar { height: 8px; background: #16223a; border-radius: 99px; margin: 9px 0; overflow: hidden; }
+.bar i { display: block; height: 100%; border-radius: 99px; background: linear-gradient(90deg, #facc15, #fb7185); }
+.point p { color: #9fb0c7; line-height: 1.55; font-size: 14.5px; }
+.point .src { color: #54677f; font-size: 12px; margin-top: 4px; }
+.watch { margin-top: 30px; }
+.watch h2 { font-size: 18px; margin-bottom: 12px; }
+.watch-item { display: flex; justify-content: space-between; gap: 12px; align-items: center;
+  background: rgba(13,20,36,.88); border: 1px solid #22314e; border-radius: 14px; padding: 13px 16px; margin-bottom: 9px; flex-wrap: wrap; }
+.watch-item code { font-size: 12px; color: #9fb0c7; word-break: break-all; }
+.ghost { background: transparent; border: 1px solid #2dd4a8; color: #2dd4a8; padding: 9px 16px; font-size: 13px; }
+footer { margin-top: 44px; color: #54677f; font-size: 13px; line-height: 1.7; }
+footer a { color: #7dd3fc; }
