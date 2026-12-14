@@ -1,0 +1,9 @@
+{
+  "client_id": "https://raw.githubusercontent.com/Najwaxwibu/mint-check-agent/main/braze-mcp-client.json",
+  "client_name": "najwa1-mcp-test",
+  "redirect_uris": ["http://127.0.0.1:8765/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "mcp:tools mcp:resources"
+}
